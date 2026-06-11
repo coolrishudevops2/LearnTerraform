@@ -1,0 +1,5 @@
+.terraform/
+.terraform.local.hcl
+terraform.tfstate*
+*.tfvars
+secrets.txt
